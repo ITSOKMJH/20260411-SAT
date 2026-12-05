@@ -1,0 +1,25 @@
+{"basis":[
+["기출 반영","최근 5개년 고빈도(신호시간·지체, 4단계 모형, HCM 용량, C-ITS, SAE 레벨, SPF, B/C, 교통영향평가, 빅데이터 O/D)","18"],
+["정책 반영","국토부 2030 모빌리티 혁신성장 로드맵(2026.2), 자율주행 성능인증제(2026 말), Neo K-UAM 그랜드챌린지(2026.12), 2027 예산(자율차 3천대), 통합정기권","10"],
+["첨단기술","자율주행·UAM·C-ITS·PBV·White Phase·AI 신호제어","10"],
+["미디어 이슈","분당 시내버스 32중 추돌(2026.11.11), 경부고속道 버스사고 연속, 고령운전, PM 규제, GTX, 지하도로","7"],
+["신규 트렌드","AI 기본법·생성형 AI, 스마트시티, 물류·주차 로봇, 탄소중립 TDM","5"]],
+"guide":[
+"✅ 필수 정복(★☆☆, 15문항): A-1, A-4, B-1, C-1, C-2, D-1, E-1, E-3, F-1, G-1, G-2, H-1, H-5, I-1, J-1 → 정의·수식 암기",
+"⚡ 집중 학습(★★☆, 25문항): A-2, A-3, B-2, B-3, D-2, D-3, E-2, E-4, F-2, G-3, H-2, I-2, J-2 등 → 비교표 작성 연습",
+"🚀 심화 도전(★★★, 10문항): A-5, B-5, C-5, D-4, E-5, F-4, G-5, H-4, I-4, J-4 → 창의적 제안 연습",
+"💡 핵심 암기 1: 황색시간 Y = t + v/(2a ± 2gG), 전적색 AR = (W+L)/v",
+"💡 핵심 암기 2: 음이항 회귀는 Var(Y)=μ+αμ²로 과분산 반영, EB는 SPF 예측치와 관측치를 가중결합",
+"💡 핵심 암기 3: 2030 로드맵 — 2027 완전자율주행 상용화, 2028 UAM 초기 서비스, 2026 말 무인자율차 B2B 성능인증제",
+"📅 내일 예고: [D] 대중교통 요금·정산체계, [G] 보행자 안전(우회전 일시정지·보행신호)"],
+"refs":[
+"국토교통부, 2030 모빌리티 혁신성장 로드맵(2026.2) — https://www.korea.kr/news/policyNewsView.do?newsId=148971442",
+"SBS Biz, 27년 완전자율주행·28년 UAM 상용화 — https://biz.sbs.co.kr/amp/article/20000293781",
+"스마트시티 종합포털, Neo K-UAM 그랜드챌린지 — https://smartcity.go.kr/?p=49155",
+"경향 위클리, 분당 시내버스 32대 연쇄추돌(2026.11.11) — https://weekly.khan.co.kr/article/202611111230001",
+"Korea JoongAng Daily, Seongnam bus crash — https://www.koreajoongangdaily.com/korea/bus-crash-in-seongnam-triggers-32vehicle-pileup-injuring-48/12966717",
+"Khaleej Times, Dubai RTA AI traffic lights (2026.11.5) — https://www.khaleejtimes.com/transport/rta-ai-traffic-lights-expected-to-reduce-dubai-congestion",
+"ITU U4SSC, Beijing autonomous intelligent signal light (2026) — https://www.itu.int/hub/publication/t-joint-u4ssc-2026-9/",
+"USDOT ITS Knowledge Resources 2026 — https://www.itskrs.its.dot.gov/2026-b02044",
+"WEF, Traffic signals for self-driving cars (White Phase) — https://www.weforum.org/stories/all/traffic-signals-self-driving-cars/",
+"도로용량편람(2023), 교통시설 투자평가지침(제7판), HCM 7th Ed., AASHTO HSM"]}
